@@ -15,24 +15,35 @@ This repository contains a complete HTML learning curriculum structured across 8
 ## 📁 Project Structure
 
 ```
-HTML-Learning-Journey/
+HTML-Repository/
 │
-├── 📄 Chapter-1.html       # Introduction & Head Elements
-├── 📄 Chapter-2.html       # Text Basics & Formatting
-├── 📄 Chapter-3.html       # List Types
-├── 📄 Chapter-4.html       # Links & Navigation
-├── 📄 Chapter-5.html       # Images & Media
-├── 📄 Chapter-6.html       # Semantic HTML
-├── 📄 Chapter-7.html       # Tables & Data
-├── 📄 Chapter-8.html       # Forms & Inputs
-├── 📄 index.html           # Main Page with Iframe Viewer
-├── 🎨 style.css            # Minimal Styling
-├── 📖 README.md            # This file
-└── 📁 src/                 # Assets directory
-    ├── 🖼️ fevicon.png
-    ├── 🖼️ Wallpaper.jpg
-    ├── 🖼️ jersey.jpg
-    └── 🏢 Devopsjayy-Logo-Dark.png
+├── 📂 Learning-Materials/          # Your learning chapters
+│   ├── Chapter-1.html
+│   ├── Chapter-2.html
+│   ├── Chapter-3.html
+│   ├── Chapter-4.html
+│   ├── Chapter-5.html
+│   ├── Chapter-6.html
+│   ├── Chapter-7.html
+│   ├── Chapter-8.html
+│   ├── index.html
+│   ├── style.css
+│   └── README.md                  # Learning-focused README
+│
+├── 📂 HTML-Project/               # Your Ascent Fitness project
+│   ├── index.html                 # Main project file
+│   ├── contact.html
+│   ├── hours.html
+│   ├── CSS/
+│   │   └── style.css
+│   ├── img/
+│   │   ├── AscentLogoo.png
+│   │   ├── Ascentcycles.png
+│   │   ├── AscentTreadmills.png
+│   │   └── apple-logo.png
+│   └── README.md                  # Project-specific README
+│
+└── README.md                      # Main repository README
 ```
 
 ## 📚 Learning Roadmap
