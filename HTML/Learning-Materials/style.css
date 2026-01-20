@@ -1,0 +1,61 @@
+* {
+  background-color: black;
+  color: #fb7423;
+  font-family: 'SF Mono';
+}
+/* Links CSS */
+a {
+  color: red;
+}
+
+a:visited {
+  color: blue;
+}
+
+a:hover,
+a:active {
+  color: greenyellow;
+}
+
+/* Iframes CSS */
+.iframe-container {
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  align-items: center; /* center horizontally */
+  gap: 40px; /* space between chapters */
+  margin: 40px 0;
+}
+
+iframe {
+  width: 40%;
+  height: 300px;
+  border-radius: 12px;
+  border: 2px solid #ccc;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+iframe:hover {
+  transform: scale(1.05);
+  border-color: orange;
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.4);
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+
+th,
+td,
+caption {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+th {
+  /* background-color: #333; */
+  color: white;
+  text-align: center;
+}

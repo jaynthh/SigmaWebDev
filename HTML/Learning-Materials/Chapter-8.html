@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Meta tags Introduction -->
+    <meta charset="UTF-8" />
+    <meta name="description" content="Learn HTML from scratch" />
+    <meta name="author" content="Jayanth Boddu" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 8: Forms & Inputs</title>
+    <link rel="icon" href="../HTML/src/fevicon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Chapter 8: Forms & Inputs</h1>
+      <h2>This Chapter is for "Creating Forms and Inputs"</h2>
+    </header>
+    <hr />
+
+    <main>
+      <article id="contact">
+        <h2><i>CONTACT FORM</i></h2>
+        <p>I'd really apprciate your feedback!</p>
+
+        <form action="https://httpbin.org/get" method="get">
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <p>
+              <label for="firstName"> Name:</label>
+              <input
+                type="text"
+                name="firstName"
+                id="firstName"
+                placeholder="Lunaa"
+                autocomplete="on"
+                required
+                autofocus
+              />
+            </p>
+            <p>
+              <label for="lastName">Last Name:</label>
+              <input
+                type="text"
+                name="lastName"
+                id="lastName"
+                placeholder="Smith"
+                autocomplete="on"
+                required
+              />
+            </p>
+            <p>
+              <label for="password">Password:</label>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                placeholder="Enter your password"
+                autocomplete="on"
+                required
+              />
+            </p>
+            <p>
+              <label for="phone">Phone:</label>
+              <input
+                type="tel"
+                name="phone"
+                id="phone"
+                placeholder="987 654 3210"
+                pattern="[0-9]{3} [0-9]{3} [0-9]{4}"
+                required
+              />
+            </p>
+            <p>
+              <label for="role">Role:</label>
+              <select name="role" id="role">
+                <optgroup label="General">
+                  <option value="teacher">Teacher</option>
+                  <option value="parent" selected>Parent</option>
+                  <option value="admin">Admin</option>
+                  <option value="Visitor">Visitor</option>
+                </optgroup>
+                <optgroup label="Student">
+                  <option value="highschool">High School</option>
+                  <option value="undergraduate">Undergraduate</option>
+                  <option value="student">Student</option>
+                </optgroup>
+                <option value="others">Others</option>
+              </select>
+            </p>
+          </fieldset>
+          <!-- New fieldset with Feedback form -->
+          <br />
+          <fieldset>
+            <legend>Feedback</legend>
+            <p>
+              <label for="feedback">Your Feedback:</label><br />
+              <textarea
+                name="feedback"
+                id="feedback"
+                cols="30"
+                rows="5"
+                placeholder="Enter your feedback here..."
+                required
+              ></textarea>
+            </p>
+            <p>
+              <input type="checkbox" name="subscribe" id="subscribe" />
+              <label for="subscribe">Subscribe to newsletter</label>
+            </p>
+            <p>
+              <input
+                type="radio"
+                name="satisfaction"
+                id="satisfied"
+                value="satisfied"
+                checked
+              />
+              <label for="satisfied">Satisfied</label><br />
+              <input
+                type="radio"
+                name="satisfaction"
+                id="neutral"
+                value="neutral"
+              />
+              <label for="neutral">Neutral</label><br />
+              <input
+                type="radio"
+                name="satisfaction"
+                id="dissatisfied"
+                value="dissatisfied"
+              />
+              <label for="dissatisfied">Dissatisfied</label>
+            </p>
+          </fieldset>
+          <br />
+
+          <button type="submit">Submit Feedback</button>
+          <button type="reset">Reset Form</button>
+        </form>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p style="text-align: center">
+        <a href="https://jayanthb.in" target="_blank">&copy;Jayanth 2026</a>
+      </p>
+    </footer>
+  </body>
+</html>

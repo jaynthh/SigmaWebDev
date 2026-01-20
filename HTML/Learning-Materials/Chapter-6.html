@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Meta tags Introduction -->
+    <meta charset="UTF-8" />
+    <meta name="description" content="Learn HTML from scratch" />
+    <meta name="author" content="Jayanth Boddu" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 6: Semantic tags</title>
+    <link rel="icon" href="../HTML/src/fevicon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Chapter 6: Semantic tags</h1>
+      <h2>This Chapter is for "Semantic Tags"</h2>
+      <nav aria-label="primary-navigation">
+        <ul>
+          <li><a href="#">Header</a></li>
+          <li><a href="#intro">Introduction</a></li>
+          <li><a href="#benefits">Benefits of Semantic Tags</a></li>
+          <li><a href="#div">Uses of div tags</a></li>
+          <li><a href="#span">Uses of span tags</a></li>
+          <li><a href="#footer">Footer</a></li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+
+    <!-- Main Body -->
+    <main>
+      <article>
+        <!--& Article tag for the main content -->
+        <h2 id="intro">Introduction to Semantic Tags</h2>
+        <section>
+          <!--& Section tag for grouping related content -->
+          <h3>What are Semantic Tags?</h3>
+          <p>
+            Semantic tags are HTML elements that convey meaning about the
+            content they contain. They provide information to both browsers and
+            developers about the structure and purpose of the content, making it
+            easier to understand and navigate.
+          </p>
+        </section>
+      </article>
+
+      <!--& Aside tag for related content -->
+      <aside>
+        <h3>Common Semantic Tags</h3>
+        <ul>
+          <li>
+            &lt;header&gt;: Represents the introductory content or a set of
+            navigational links.
+          </li>
+          <li>
+            &lt;nav&gt;: Defines a section that contains navigation links.
+          </li>
+          <li>&lt;main&gt;: Specifies the main content of a document.</li>
+          <li>
+            &lt;article&gt;: Represents a self-contained piece of content.
+          </li>
+          <li>&lt;section&gt;: Defines a section in a document.</li>
+          <li>
+            &lt;aside&gt;: Contains content that is tangentially related to the
+            main content.
+          </li>
+          <li>
+            &lt;footer&gt;: Represents the footer of a document or section.
+          </li>
+        </ul>
+      </aside>
+
+      <!--& Details & summary used for collapsible sections -->
+
+      <details id="benefits">
+        <summary>Benefits of Using Semantic Tags</summary>
+        <ul>
+          <li>
+            Improved Accessibility: Semantic tags help screen readers and other
+            assistive technologies understand the structure of the content.
+          </li>
+          <li>
+            Better SEO: Search engines can better interpret the content of a
+            webpage when semantic tags are used appropriately.
+          </li>
+          <li>
+            Enhanced Readability: Semantic tags make the HTML code more readable
+            and maintainable for developers.
+          </li>
+          <li>
+            Consistent Structure: They provide a consistent way to structure web
+            content, making it easier to design and style with CSS.
+          </li>
+        </ul>
+      </details>
+
+      <!--& div tag are used for grouping content -->
+      <div id="div">
+        <h3>Uses of div tags</h3>
+        <p>
+          The &lt;div&gt; tag is a generic container used to group together
+          related elements for styling or scripting purposes. It does not convey
+          any specific meaning about its content, but it is useful for layout
+          and organization.
+        </p>
+        Common uses of the &lt;div&gt; tag include:
+        <ul>
+          <li>Creating sections of a webpage for styling with CSS.</li>
+          <li>Grouping elements for JavaScript manipulation.</li>
+          <li>Structuring complex layouts with nested containers.</li>
+        </ul>
+      </div>
+
+      <!--& span tag for inline styling -->
+      <span id="span">
+        <h3>Uses of span tags</h3>
+        <p>
+          The &lt;span&gt; tag is an inline container used to apply styles or
+          scripts to a specific portion of text or other inline elements. Like
+          the &lt;div&gt; tag, it does not convey any specific meaning about its
+          content.
+        </p>
+        Common uses of the &lt;span&gt; tag include:
+        <ul>
+          <li>Applying CSS styles to a part of the text.</li>
+          <li>Targeting specific text for JavaScript manipulation.</li>
+          <li>Highlighting or emphasizing certain words or phrases.</li>
+        </ul>
+      </span>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <p><a href="#">Back to Top</a> <br /></p>
+      <p><a href="/">Back to Home Page</a> <br /></p>
+
+      <p style="text-align: center">
+        <a href="https://jayanthb.in" target="_blank">&copy; Jayanth 2026</a>
+        <br />
+        <!--& time attribute -->
+        Last updated at <time datetime="00:18">12:18 AM</time>
+      </p>
+    </footer>
+  </body>
+</html>

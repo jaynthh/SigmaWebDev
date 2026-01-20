@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Meta tags Introduction -->
+    <meta charset="UTF-8" />
+    <meta name="description" content="Learn HTML from scratch" />
+    <meta name="author" content="Jayanth Boddu" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 7: Create tables</title>
+    <link rel="icon" href="../HTML/src/fevicon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Chapter 7: create tables</h1>
+    <h2>This Chapter is for "Creating Tables"</h2>
+    <hr />
+
+    <table>
+      <!-- caption: table caption -->
+      <caption>
+        My Daily Schedule
+      </caption>
+
+      <!-- tr: table row -->
+      <!-- td: table data -->
+      <!-- th: table header -->
+      <thead>
+        <tr>
+          <th></th>
+          <th>Time</th>
+          <th>Activity</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <th>Morning</th>
+          <td>
+            <time datetime="08:00">8AM</time> -
+            <time datetime="11:00">11AM</time>
+          </td>
+          <td>Write code</td>
+        </tr>
+
+        <tr>
+          <th>Afternoon</th>
+          <td>
+            <time datetime="11:00">11AM</time> -
+            <time datetime="12:00">12PM</time>
+          </td>
+          <td>Practice code</td>
+        </tr>
+        <tr>
+          <th>Afternoon</th>
+          <td>
+            <time datetime="12:00">12PM</time> -
+            <time datetime="13:00">1PM</time>
+          </td>
+          <td>Lunch</td>
+        </tr>
+        <tr>
+          <th rowspan="2">Afternoon</th>
+          <!--& Rowspan is used to span the cell across multiple rows -->
+          <td rowspan="2">
+            <time datetime="13:00">1PM</time> -
+            <time datetime="17:00">5PM</time>
+          </td>
+          <td>Rest Period</td>
+        </tr>
+        <tr>
+          <!-- <th>Evening</th> -->
+          <td>Play games</td>
+        </tr>
+        <tr>
+          <th>Evening</th>
+          <td>
+            <time datetime="17:00">5PM</time> -
+            <time datetime="19:00">7PM</time>
+          </td>
+          <td>Study Another subject</td>
+        </tr>
+        <tr>
+          <td colspan="3">Free Time</td>
+          <!--& colspan is used to span the cell across multiple columns -->
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">EAT - CODE - SLEEP - REPEAT</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <!-- Footer -->
+    <footer>
+      <p style="text-align: center">
+        <a href="https://jayanthb.in" target="_blank">&copy; Jayanth 2026</a>
+      </p>
+    </footer>
+  </body>
+</html>
